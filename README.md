@@ -36,6 +36,7 @@
 
 <br/>
 
+[**📄 Resume — PDF**](./Om_Patel_Resume.pdf) &nbsp;·&nbsp;
 [**🌐 Portfolio — omiverse.dpdns.org**](https://omiverse.dpdns.org) &nbsp;·&nbsp;
 [**💼 LinkedIn — ompatel1509**](https://www.linkedin.com/in/ompatel1509) &nbsp;·&nbsp;
 [**📸 Instagram — @omi.verse__**](https://www.instagram.com/omi.verse__) &nbsp;·&nbsp;
