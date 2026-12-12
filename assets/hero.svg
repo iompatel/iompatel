@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-label="Aum Patel — Hero Intro">
-  <title>Aum Patel — Hero Intro</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-label="Om Patel — Hero Intro">
+  <title>Om Patel — Hero Intro</title>
   <defs>
     
     <linearGradient id="hero-bg-grad" x1="0" y1="0" x2="1" y2="1">
@@ -111,7 +111,7 @@
     <!-- Oversized Rising-Mask Name -->
     <g clip-path="url(#hero-name-mask)">
       <g class="hero-name-anim">
-        <text x="46" y="156" font-size="70" font-weight="700" letter-spacing="-2" fill="#f4f6fb">AUM PATEL<tspan fill="url(#hero-accent-grad)">.</tspan></text>
+        <text x="46" y="156" font-size="70" font-weight="700" letter-spacing="-2" fill="#f4f6fb">OM PATEL<tspan fill="url(#hero-accent-grad)">.</tspan></text>
       </g>
     </g>
 
